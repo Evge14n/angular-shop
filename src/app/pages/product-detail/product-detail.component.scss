@@ -1,0 +1,358 @@
+.detail {
+    padding-top: 72px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 24px 0;
+    font-size: .85rem;
+}
+
+.breadcrumb a {
+    color: rgba(255, 255, 255, .4);
+    text-decoration: none;
+    transition: color .2s;
+}
+
+.breadcrumb a:hover {
+    color: #a855f7;
+}
+
+.breadcrumb span {
+    color: rgba(255, 255, 255, .2);
+}
+
+.current {
+    color: rgba(255, 255, 255, .7);
+}
+
+.detail__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 20px 0 60px;
+}
+
+.detail__image-main {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, .03);
+    border: 1px solid rgba(255, 255, 255, .06);
+}
+
+.badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+
+.detail__img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    display: block;
+}
+
+.cat {
+    color: #a855f7;
+    font-size: .8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.name {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 12px 0 16px;
+    line-height: 1.2;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.stars {
+    font-size: 1rem;
+    letter-spacing: 2px;
+}
+
+.rv {
+    color: #fff;
+    font-weight: 700;
+}
+
+.rc {
+    color: rgba(255, 255, 255, .4);
+    font-size: .85rem;
+}
+
+.price-block {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.price {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.old {
+    color: rgba(255, 255, 255, .3);
+    font-size: 1.1rem;
+    text-decoration: line-through;
+}
+
+.disc {
+    background: rgba(239, 68, 68, .15);
+    color: #ef4444;
+    font-size: .85rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.desc {
+    color: rgba(255, 255, 255, .55);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.opt {
+    margin-bottom: 20px;
+}
+
+.lbl {
+    color: rgba(255, 255, 255, .6);
+    font-size: .85rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.colors {
+    display: flex;
+    gap: 8px;
+}
+
+.cbtn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    cursor: pointer;
+    transition: all .2s;
+}
+
+.cbtn:hover {
+    transform: scale(1.15);
+}
+
+.cbtn.active {
+    border-color: #a855f7;
+    box-shadow: 0 0 15px rgba(168, 85, 247, .3);
+}
+
+.sizes {
+    display: flex;
+    gap: 8px;
+}
+
+.sbtn {
+    min-width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid rgba(255, 255, 255, .1);
+    color: rgba(255, 255, 255, .7);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s;
+}
+
+.sbtn:hover {
+    background: rgba(255, 255, 255, .08);
+}
+
+.sbtn.active {
+    background: rgba(99, 102, 241, .15);
+    border-color: rgba(99, 102, 241, .4);
+    color: #a5b4fc;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.qb {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .1);
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all .2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qb:hover {
+    background: rgba(99, 102, 241, .15);
+}
+
+.qv {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    min-width: 30px;
+    text-align: center;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.add-btn {
+    flex: 1;
+    padding: 16px 32px;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    border: none;
+    border-radius: 14px;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .3s;
+    box-shadow: 0 8px 30px rgba(99, 102, 241, .3);
+}
+
+.add-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(99, 102, 241, .45);
+}
+
+.add-btn.disabled {
+    background: rgba(255, 255, 255, .08);
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.wish-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid rgba(255, 255, 255, .1);
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: all .2s;
+}
+
+.wish-btn:hover {
+    background: rgba(255, 255, 255, .08);
+}
+
+.wish-btn.active {
+    background: rgba(239, 68, 68, .1);
+    border-color: rgba(239, 68, 68, .2);
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ft {
+    color: rgba(255, 255, 255, .5);
+    font-size: .9rem;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, .02);
+    border-radius: 10px;
+}
+
+.related {
+    padding: 40px 0 60px;
+    border-top: 1px solid rgba(255, 255, 255, .06);
+}
+
+.related h2 {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0 0 24px;
+}
+
+.related__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.not-found {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.not-found span {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.not-found h2 {
+    color: #fff;
+    margin: 0 0 16px;
+}
+
+.not-found a {
+    color: #a855f7;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .detail__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .name {
+        font-size: 1.5rem;
+    }
+
+    .related__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

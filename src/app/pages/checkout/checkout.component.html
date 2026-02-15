@@ -1,0 +1,73 @@
+<div class="checkout">
+    <div class="container">
+        @if (orderPlaced) {
+        <div class="success">
+            <span class="success__icon">✅</span>
+            <h2>Замовлення оформлене!</h2>
+            <p>Дякуємо за покупку. Ми зв'яжемось з вами найближчим часом.</p>
+            <a routerLink="/" class="success__btn">На головну</a>
+        </div>
+        } @else {
+        <h1 class="title">Оформлення замовлення</h1>
+        <div class="checkout__grid">
+            <div class="checkout__form">
+                <div class="form-section">
+                    <h3>📋 Контактна інформація</h3>
+                    <div class="form-row">
+                        <div class="form-group"><label>Ім'я</label><input type="text" placeholder="Ваше ім'я"
+                                class="input" /></div>
+                        <div class="form-group"><label>Прізвище</label><input type="text" placeholder="Ваше прізвище"
+                                class="input" /></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Email</label><input type="email"
+                                placeholder="email&#64;example.com" class="input" /></div>
+                        <div class="form-group"><label>Телефон</label><input type="tel" placeholder="+380 XX XXX XX XX"
+                                class="input" /></div>
+                    </div>
+                </div>
+                <div class="form-section">
+                    <h3>🚚 Доставка</h3>
+                    <div class="form-group"><label>Місто</label><input type="text" placeholder="Ваше місто"
+                            class="input" /></div>
+                    <div class="form-group"><label>Відділення НП / адреса</label><input type="text"
+                            placeholder="Відділення або адреса" class="input" /></div>
+                </div>
+                <div class="form-section">
+                    <h3>💳 Оплата</h3>
+                    <div class="pay-options">
+                        <label class="pay-opt"><input type="radio" name="pay" checked /><span>Оплата при
+                                отриманні</span></label>
+                        <label class="pay-opt"><input type="radio" name="pay" /><span>Картою онлайн</span></label>
+                    </div>
+                </div>
+            </div>
+            <div class="checkout__summary">
+                <h3>Ваше замовлення</h3>
+                @for (item of cart.items(); track item.product.id) {
+                <div class="summary-item">
+                    <img [src]="item.product.image" [alt]="item.product.name" />
+                    <div class="summary-item__info">
+                        <span class="summary-item__name">{{ item.product.name }}</span>
+                        <span class="summary-item__qty">× {{ item.quantity }}</span>
+                    </div>
+                    <span class="summary-item__price">{{ item.product.price * item.quantity | currency:'UAH':'₴':'1.0-0'
+                        }}</span>
+                </div>
+                }
+                @if (cart.totalDiscount() > 0) {
+                <div class="summary-row"><span>Знижка:</span><span class="green">−{{ cart.totalDiscount() |
+                        currency:'UAH':'₴':'1.0-0' }}</span></div>
+                }
+                <div class="summary-row"><span>Доставка:</span><span>{{ cart.totalPrice() >= 999 ? 'Безкоштовно' : '₴80'
+                        }}</span></div>
+                <div class="summary-total"><span>Разом:</span><span>{{ cart.totalPrice() | currency:'UAH':'₴':'1.0-0'
+                        }}</span></div>
+                <button class="order-btn" (click)="placeOrder()" [disabled]="cart.items().length === 0">
+                    Підтвердити замовлення
+                </button>
+            </div>
+        </div>
+        }
+    </div>
+</div>
